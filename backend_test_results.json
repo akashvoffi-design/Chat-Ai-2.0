@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "total_tests": 12,
+    "passed_tests": 11,
+    "failed_tests": 1,
+    "success_rate": 91.66666666666666
+  },
+  "test_results": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:21.590570"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:21.885491"
+    },
+    {
+      "test": "Duplicate User Registration",
+      "success": true,
+      "details": "Status: 400",
+      "timestamp": "2025-10-21T03:45:21.924525"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:22.187560"
+    },
+    {
+      "test": "Invalid Login",
+      "success": true,
+      "details": "Status: 401",
+      "timestamp": "2025-10-21T03:45:22.228764"
+    },
+    {
+      "test": "Unauthorized Access",
+      "success": false,
+      "details": "Status: 403 (Expected: 401), Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-10-21T03:45:22.268183"
+    },
+    {
+      "test": "Get Conversations",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:22.310866"
+    },
+    {
+      "test": "Send Message (New Conversation)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:24.953951"
+    },
+    {
+      "test": "Send Message (Existing Conversation)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:31.495071"
+    },
+    {
+      "test": "Get Messages",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:31.550763"
+    },
+    {
+      "test": "Get Conversations",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:31.590259"
+    },
+    {
+      "test": "Delete Conversation",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-10-21T03:45:31.629354"
+    }
+  ]
+}
